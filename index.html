@@ -675,12 +675,6 @@
             বট মেম্বারশিপ যাচাই সফল হয়েছে। নিচের বাটনে চাপ দিয়ে সরাসরি টেরা বক্স ভিডিওটি দেখুন:
         </p>
 
-        <!-- Direct Link Box with Copy -->
-        <div style="background: rgba(15, 23, 42, 0.85); border: 1px dashed #10b981; border-radius: 8px; padding: 10px 12px; margin-bottom: 16px; word-break: break-all; text-align: left;">
-            <div style="font-size: 11px; color: #94a3b8; margin-bottom: 4px; text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px;">TeraBox Link:</div>
-            <a id="tb-unlocked-raw-link" href="#" target="_blank" style="color: #38bdf8; text-decoration: underline; font-size: 13px; font-weight: 500;">https://1024terabox.com</a>
-        </div>
-
         <div class="action-btn-group" style="display: flex; flex-direction: column; gap: 10px;">
             <a class="btn-action" id="btn-open-terabox" href="#" target="_blank" style="background: linear-gradient(135deg, #10b981, #059669); color: #fff; font-weight: 700; border: none; text-decoration: none; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(16,185,129,0.35); padding: 13px 20px; border-radius: 8px; font-size: 15px; cursor: pointer;">
                 🚀 Open Video in TeraBox
@@ -2418,18 +2412,6 @@
             }
         }
 
-        const rawLinkEl = document.getElementById('tb-unlocked-raw-link');
-        if (rawLinkEl) {
-            rawLinkEl.href = finalTbUrl;
-            rawLinkEl.innerText = finalTbUrl;
-            rawLinkEl.onclick = (e) => {
-                if (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.openLink) {
-                    e.preventDefault();
-                    window.Telegram.WebApp.openLink(finalTbUrl);
-                }
-            };
-        }
-
         const openBtn = document.getElementById('btn-open-terabox');
         if (openBtn) {
             openBtn.href = finalTbUrl;
@@ -2457,17 +2439,10 @@
             };
         }
 
-        if (window.Telegram && window.Telegram.WebApp) {
+        // Hide Telegram native bottom MainButton to keep only the two in-page buttons
+        if (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.MainButton) {
             try {
-                const tg = window.Telegram.WebApp;
-                if (tg.MainButton) {
-                    const t = I18N[currentLang] || I18N.bn;
-                    tg.MainButton.setText(t.tb_open_btn ? t.tb_open_btn.toUpperCase() : "🚀 OPEN TERABOX VIDEO");
-                    tg.MainButton.show();
-                    tg.MainButton.onClick(() => {
-                        tg.openLink(finalTbUrl);
-                    });
-                }
+                window.Telegram.WebApp.MainButton.hide();
             } catch (_) {}
         }
     }
