@@ -115,5 +115,14 @@
     "dur": "--",
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1TbCpE13CNOg9UHhZI8DuSw"
+  },
+  "1e9YBhPLTMqrFX2JzUbsk6A": {
+    "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=624972187635&type=M3U8_AUTO_480&fid=128325569511720&sign=84d8e404cf95afd101698cfc6f21d6f566adab05&timestamp=1795976379&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=895675374165924678",
+    "title": "video_2022-08-27_15-26-10_.mp4",
+    "size": "32.2 MB",
+    "res": "480p",
+    "dur": "--",
+    "type": "Video",
+    "terabox_url": "https://1024terabox.com/s/1e9YBhPLTMqrFX2JzUbsk6A"
   }
 }
