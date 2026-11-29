@@ -6,8 +6,7 @@
     <title>TeraBox Stream Player</title>
     <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
     <script src="https://telegram.org/js/telegram-web-app.js"></script>
-    <!-- Monetag Ad Network SDK for Telegram Mini App / Web -->
-    <script src="https://libtl.com/sdk.js" data-zone="12108854" data-sdk="show_12108854"></script>
+    <!-- Monetag Ad Network SDK loaded dynamically only when ads enabled -->
     <style>
         :root {
             --bg-color: #0b1120;
@@ -667,6 +666,25 @@
         </div>
     </div>
 
+    <!-- TeraBox Direct Link Unlocked Card -->
+    <div id="terabox-unlocked-box" class="card-notice" style="display:none; border-color: #10b981; background: rgba(16, 185, 129, 0.08); text-align: center; padding: 22px 16px;">
+        <div style="font-size: 38px; margin-bottom: 10px;">🎉</div>
+        <h3 id="tb-unlocked-title" style="color: #10b981; font-size: 18px; margin-bottom: 8px;">✅ TeraBox Video Ready!</h3>
+        <p id="tb-unlocked-video-title" style="color: #f8fafc; font-weight: 600; font-size: 14px; margin-bottom: 12px; word-break: break-word; display: none;"></p>
+        <p id="tb-unlocked-desc" style="color: var(--text-muted); font-size: 13px; margin: 0 0 16px;">
+            বট মেম্বারশিপ যাচাই সফল হয়েছে। নিচের বাটনে চাপ দিয়ে সরাসরি টেরা বক্স ভিডিওটি দেখুন:
+        </p>
+
+        <div class="action-btn-group" style="display: flex; flex-direction: column; gap: 10px;">
+            <a class="btn-action" id="btn-open-terabox" href="#" target="_blank" style="background: linear-gradient(135deg, #10b981, #059669); color: #fff; font-weight: 700; border: none; text-decoration: none; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(16,185,129,0.35); padding: 13px 20px; border-radius: 8px; font-size: 15px; cursor: pointer;">
+                🚀 Open Video in TeraBox
+            </a>
+            <button class="btn-action" id="btn-copy-terabox" type="button" style="background: #334155; color: #f8fafc; font-weight: 600; border: 1px solid #475569; padding: 10px 16px; border-radius: 8px; font-size: 13px; cursor: pointer;">
+                📋 Copy TeraBox Link
+            </button>
+        </div>
+    </div>
+
     <!-- Unregistered User Card (Join Bot Prompt) -->
     <div id="join-bot-box" class="card-notice" style="display:none;">
         <h3 id="join-box-title">🔒 Membership Required</h3>
@@ -1044,7 +1062,12 @@
             expand_btn: "↗ Expand",
             close_btn: "✕ Close",
             generating_stream_title: "⚡ Generating New Direct Stream...",
-            generating_stream_desc: "Please wait 2-3s, video will play automatically..."
+            generating_stream_desc: "Please wait 2-3s, video will play automatically...",
+            tb_unlocked_title: "✅ TeraBox Video Ready!",
+            tb_unlocked_desc: "Bot membership verified successfully. Click the button below to watch the video directly on TeraBox:",
+            tb_open_btn: "🚀 Open Video in TeraBox",
+            tb_copy_btn: "📋 Copy TeraBox Link",
+            tb_copied: "✅ Copied to Clipboard!"
         },
         hi: {
             size: "📦 आकार",
@@ -1159,6 +1182,28 @@
         const btnVerifyMem = document.getElementById('btn-verify-membership');
         if (btnVerifyMem && !btnVerifyMem.disabled) {
             btnVerifyMem.innerText = t.gate_verify_btn;
+        }
+
+        // TeraBox Link Mode Card Localization
+        const tbBoxTitle = document.getElementById('tb-unlocked-title');
+        const tbBoxDesc = document.getElementById('tb-unlocked-desc');
+        const tbBoxBtn = document.getElementById('btn-open-terabox');
+        if (tbBoxTitle) {
+            tbBoxTitle.innerText = currentLang === 'bn' ? "✅ টেরা বক্স ভিডিও প্রস্তুত!" : (currentLang === 'hi' ? "✅ TeraBox वीडियो तैयार है!" : "✅ TeraBox Video Ready!");
+        }
+        if (tbBoxDesc) {
+            tbBoxDesc.innerText = currentLang === 'bn' 
+                ? "বট মেম্বারশিপ যাচাই সফল হয়েছে। নিচের বাটনে চাপ দিয়ে সরাসরি টেরা বক্স ভিডিওটি দেখুন:"
+                : (currentLang === 'hi' 
+                    ? "बॉट सदस्यता सत्यापन सफल रहा! TeraBox में वीडियो देखने के लिए नीचे दिए गए बटन पर टैप करें:"
+                    : "Bot membership verified successfully! Tap below to open your video in TeraBox:");
+        }
+        if (tbBoxBtn) {
+            tbBoxBtn.innerText = currentLang === 'bn' 
+                ? "🚀 টেরা বক্সে ভিডিওটি ওপেন করুন"
+                : (currentLang === 'hi' 
+                    ? "🚀 TeraBox में वीडियो खोलें"
+                    : "🚀 Open Video in TeraBox");
         }
 
         const joinTitle = document.getElementById('join-box-title'); if (joinTitle) joinTitle.innerText = t.join_title;
@@ -1298,7 +1343,7 @@
     // ==========================================
     // MONETAG AD NETWORK CONFIGURATION (ZONE ID: 12108854)
     // ==========================================
-    let MONETAG_ZONE_ID = "12108854";
+    let MONETAG_ZONE_ID = "12016303";
     let MONETAG_MIDROLL_INTERVAL = 180; // default 3 minutes
     let MONETAG_ADS_ENABLED = true;
     let isAdMode = false;
@@ -1323,6 +1368,7 @@
     }
 
     function initMonetagSdk() {
+        if (!MONETAG_ADS_ENABLED || isTeraBoxLinkMode) return;
         if (!MONETAG_ZONE_ID) return;
         let script = document.getElementById('monetag-sdk');
         if (!script) {
@@ -1363,9 +1409,9 @@
     // Format 1: In-App Interstitial (Automatic background frequency)
     // ONLY executed for non-VIP users in Ad Mode!
     async function initInAppInterstitial() {
-        if (!isAdMode || isVip || !MONETAG_ADS_ENABLED) return;
+        if (!isAdMode || isVip || !MONETAG_ADS_ENABLED || isTeraBoxLinkMode) return;
         const sdkFn = await waitForMonetagSdk(8000);
-        if (typeof sdkFn === 'function' && isAdMode && !isVip && MONETAG_ADS_ENABLED) {
+        if (typeof sdkFn === "function" && isAdMode && !isVip && MONETAG_ADS_ENABLED && !isTeraBoxLinkMode) {
             try {
                 sdkFn({
                     type: 'inApp',
@@ -1388,7 +1434,7 @@
     function showRewardedAdWithEnforcement() {
         return new Promise((resolve) => {
             // Paid users, direct mode, or Monetag disabled: bypass ads 100%
-            if (!isAdMode || isVip || !MONETAG_ADS_ENABLED) {
+            if (!isAdMode || isVip || !MONETAG_ADS_ENABLED || isTeraBoxLinkMode) {
                 resolve();
                 return;
             }
@@ -1585,9 +1631,9 @@
 
     // Format 3: Rewarded Popup (Used for mid-roll & download click)
     async function showRewardedPopup() {
-        if (!isAdMode || isVip || !MONETAG_ADS_ENABLED) return true;
+        if (!isAdMode || isVip || !MONETAG_ADS_ENABLED || isTeraBoxLinkMode) return true;
         const sdkFn = await waitForMonetagSdk(3000);
-        if (typeof sdkFn === 'function' && isAdMode && !isVip && MONETAG_ADS_ENABLED) {
+        if (typeof sdkFn === "function" && isAdMode && !isVip && MONETAG_ADS_ENABLED && !isTeraBoxLinkMode) {
             try {
                 return await sdkFn('pop').then(() => true).catch(() => false);
             } catch (_) {
@@ -1928,7 +1974,7 @@
 
         // PARALLEL ARCHITECTURE: Launch Ad IMMEDIATELY for free users while video generates in background!
         let adPromise = Promise.resolve();
-        if (!isVip && MONETAG_ADS_ENABLED) {
+        if (!isVip && MONETAG_ADS_ENABLED && !isTeraBoxLinkMode) {
             isAdMode = true;
             try { localStorage.removeItem("unlocked_" + sParam); } catch (_) {}
             adPromise = showRewardedAdWithEnforcement();
@@ -2305,6 +2351,102 @@
     }
 
     // Main Dispatcher Logic
+    
+    // TeraBox Direct Link Helper Functions (Zero Ads, Fast GitHub raw & authenticated fetch)
+    async function resolveTeraBoxUrl(param) {
+        if (!param) return { url: "https://1024terabox.com", title: null };
+        if (param.startsWith('http://') || param.startsWith('https://')) {
+            return { url: param, title: null };
+        }
+        // 1. Direct raw GitHub fetch (FAST, NO RATE LIMIT, returns pure JSON)
+        try {
+            const rawUrl = `https://raw.githubusercontent.com/giveaway-free/Terabox-Link-to-Video/data/v/${encodeURIComponent(param)}.json?_t=${Date.now()}`;
+            const rRes = await fetch(rawUrl, { cache: 'no-store' });
+            if (rRes.ok) {
+                const data = await rRes.json();
+                if (data && data.terabox_url) {
+                    return { url: data.terabox_url, title: data.title || null };
+                }
+            }
+        } catch (_) {}
+
+        // 2. Fallback: Authenticated GitHub API fetch
+        try {
+            const ghUrl = `https://api.github.com/repos/giveaway-free/Terabox-Link-to-Video/contents/v/${encodeURIComponent(param)}.json?ref=data&_t=${Date.now()}`;
+            const gRes = await fetch(ghUrl, {
+                headers: { 'Accept': 'application/vnd.github.v3+json', 'Authorization': `token ${GH_DATA_TOKEN}` },
+                cache: 'no-store'
+            });
+            if (gRes.ok) {
+                const gJson = await gRes.json();
+                if (gJson && gJson.content) {
+                    const sVid = JSON.parse(decodeURIComponent(escape(atob(gJson.content.replace(/\s/g, '')))));
+                    if (sVid && sVid.terabox_url) {
+                        return { url: sVid.terabox_url, title: sVid.title || null };
+                    }
+                }
+            }
+        } catch (_) {}
+
+        // 3. Fallback: Standard TeraBox URL with the param ID
+        return { url: `https://1024terabox.com/s/${param}`, title: null };
+    }
+
+    function showTeraBoxLinkUnlocked(finalTbUrl, videoTitle) {
+        document.getElementById('loading-box').style.display = 'none';
+        const mGate = document.getElementById('membership-gate-box');
+        if (mGate) mGate.style.display = 'none';
+
+        const tbBox = document.getElementById('terabox-unlocked-box');
+        if (!tbBox) return;
+
+        tbBox.style.display = 'block';
+
+        const vTitleEl = document.getElementById('tb-unlocked-video-title');
+        if (vTitleEl) {
+            if (videoTitle) {
+                vTitleEl.innerText = "🎬 " + videoTitle;
+                vTitleEl.style.display = 'block';
+            } else {
+                vTitleEl.style.display = 'none';
+            }
+        }
+
+        const openBtn = document.getElementById('btn-open-terabox');
+        if (openBtn) {
+            openBtn.href = finalTbUrl;
+            openBtn.onclick = (e) => {
+                if (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.openLink) {
+                    e.preventDefault();
+                    window.Telegram.WebApp.openLink(finalTbUrl);
+                }
+            };
+        }
+
+        const copyBtn = document.getElementById('btn-copy-terabox');
+        if (copyBtn) {
+            copyBtn.onclick = () => {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(finalTbUrl).then(() => {
+                        const orig = copyBtn.innerText;
+                        const t = I18N[currentLang] || I18N.bn;
+                        copyBtn.innerText = t.tb_copied || "✅ লিঙ্ক কপি হয়েছে!";
+                        setTimeout(() => { copyBtn.innerText = orig; }, 2500);
+                    });
+                } else {
+                    prompt("Copy TeraBox Link:", finalTbUrl);
+                }
+            };
+        }
+
+        // Hide Telegram native bottom MainButton to keep only the two in-page buttons
+        if (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.MainButton) {
+            try {
+                window.Telegram.WebApp.MainButton.hide();
+            } catch (_) {}
+        }
+    }
+
     async function initMiniApp() {
         initLanguage();
         const langBtn = document.getElementById('btn-player-lang');
@@ -2323,13 +2465,21 @@
             initMonetagSdk();
         }
 
+        let isTeraBoxLinkMode = false;
+        if (urlParams.get('mode') === 'terabox' || urlParams.get('tb') === '1') {
+            isTeraBoxLinkMode = true;
+        }
+
         if (urlParams.get('ad') === '1' || urlParams.get('mode') === 'ad') {
             isAdMode = true;
         }
 
         let rawParam = getTelegramStartParam();
         if (rawParam) {
-            if (rawParam.startsWith('ad_')) {
+            if (rawParam.startsWith('tb_')) {
+                isTeraBoxLinkMode = true;
+                rawParam = rawParam.substring(3);
+            } else if (rawParam.startsWith('ad_')) {
                 isAdMode = true;
                 rawParam = rawParam.substring(3);
             } else if (rawParam.endsWith('_ad')) {
@@ -2666,6 +2816,14 @@
                     if (newStatus.canPlay) {
                         cleanupGate();
                         document.getElementById('membership-gate-box').style.display = 'none';
+                        if (isTeraBoxLinkMode) {
+                            document.getElementById('loading-box').style.display = 'block';
+                            document.getElementById('loading-title').innerText = t.unlocked_success || "✅ Unlocked! Loading video...";
+                            resolveTeraBoxUrl(sParam).then((res) => {
+                                showTeraBoxLinkUnlocked(res.url, res.title);
+                            });
+                            return;
+                        }
                         document.getElementById('loading-box').style.display = 'block';
                         document.getElementById('loading-title').innerText = t.unlocked_success || "✅ Unlocked! Loading video...";
                         document.getElementById('loading-desc').innerText = t.loading_desc || "Preparing video stream...";
@@ -2733,6 +2891,16 @@
         const probeResult = await probeFullMembershipStatus(userIdStr, startParam);
         if (!probeResult.canPlay) {
             activateMembershipSecurityGate(userIdStr, startParam, probeResult);
+            return;
+        }
+
+        // TeraBox Link Mode: User is verified joined and unblocked! Open/show the TeraBox link directly!
+        if (isTeraBoxLinkMode) {
+            document.getElementById('loading-box').style.display = 'block';
+            const curT = I18N[currentLang] || I18N.bn;
+            document.getElementById('loading-title').innerText = curT.unlocked_success || "✅ Unlocked! Loading video...";
+            const resolved = await resolveTeraBoxUrl(startParam);
+            showTeraBoxLinkUnlocked(resolved.url, resolved.title);
             return;
         }
 
