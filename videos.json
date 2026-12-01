@@ -943,5 +943,14 @@
     "dur": "01:37",
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1tYak9XbVbnLSHTxdbVB8IA"
+  },
+  "17rPtWocx-yqyoOk3i-iYFw": {
+    "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=103986708605&type=M3U8_AUTO_480&fid=520058879687472&sign=b4a1626fdde6a577b4431041bb08fdfc2ce97b47&timestamp=1796142603&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=741897955479091829",
+    "title": "2023-08-19-05-18-43(3).mp4",
+    "size": "26.2 MB",
+    "res": "480p",
+    "dur": "--",
+    "type": "Video",
+    "terabox_url": "https://1024terabox.com/s/17rPtWocx-yqyoOk3i-iYFw"
   }
 }
