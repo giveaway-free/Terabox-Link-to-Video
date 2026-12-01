@@ -665,15 +665,6 @@
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1PaeIg1AQxuBfMoD52PaRsA"
   },
-  "1FQ_ONofOXl5GOvmp7LIvOA": {
-    "stream_url": "https://white-pine-9323.wipypi.workers.dev/fast_stream?token=3QiQ1xnqv8xSlVfMD5z5IWahhLF9fBeMErZ13an_StNE2CCiH41uyw1PjmWLc7OgDw2RxcCcU9l7ASWsrwuvgvzt0bwpYOxQ3lwbpSkRhsid85vNNpPGaVKfASRSD0lsFTboiksjnNS5r_DCRi-L0qpnXYm8lnzpQY8SOcAlpKi5gBS0axzBZ7zMHgiwR0LNEtS6-O9yViU20nkZUjfsAV0dBm283RzlwDyhNcZr7-N0rhnU3rPsff9KaEn8ZDD8w3-HRBw0YfX27o2ez2a79ps8DJv8uGRTL61vj4IxGO150Ajnm2JWkKtQFy0q0u6JYYmACkXcs_DdmjBTvS2gJ5CVRI3RJMuZa_fvFXKppbG0V2nYv5DMLxVaKFs.m3u8",
-    "title": "5_6188396344177068734.mp4",
-    "size": "305.4 MB",
-    "res": "Auto (Adaptive)",
-    "dur": "12:52",
-    "type": "Video",
-    "terabox_url": "https://1024terabox.com/s/1FQ_ONofOXl5GOvmp7LIvOA"
-  },
   "1Mfn3TD0w_GrfsoFT6OhMoA": {
     "stream_url": "https://iteraplay.tera-api95.workers.dev/fast_stream?token=qOLUdB-xRV_v6Z1Rbdn7YKLfLq92B3iC9tClu-P5OdOlnna-_LPh4iCq1PnCI6U1Zz3kf_xMJmGf1dRMYyi4Fmo-uS-8PAzyf4u34kJsvEf0euwH0GbD0VGgMlKS7GIpNyKlBVJ8PW23x3ryjLW1AgwgACi_tdcCNm2l7PoUjMCchjWj1aUsbMhqMxgIcB4CXSlVgPbtt-WCMuWp1RFoWrxCHnLRDWr0b-SVkbYiiZi16giOaTqvIpEPMMOGXbkpOLCeOgWlYAsE8bvyexUEnoo4xdgym4k-G1dSW4XuHDDEjvuN9-L75Q_FQvU9EkqpCwNgNHGy0284HN-6YyPjV_9UQPtJB91EpxK-7aWphYEkZar4dr9KbLoxAuE7gtf2.m3u8",
     "title": "fo5FEGap6QOLhW4i(1)(1).mp4",
@@ -1087,5 +1078,14 @@
     "dur": "--",
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1Xhu3_wzigLGwzqNPEni-Sw"
+  },
+  "1FQ_ONofOXl5GOvmp7LIvOA": {
+    "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=650672138844&type=M3U8_AUTO_480&fid=401908281051324&sign=20812bdbdf4972199f9d9f8afea0634c9121a9c8&timestamp=1796150950&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=662691200942019493",
+    "title": "5_6188396344177068734.mp4",
+    "size": "305.4 MB",
+    "res": "480p",
+    "dur": "--",
+    "type": "Video",
+    "terabox_url": "https://1024terabox.com/s/1FQ_ONofOXl5GOvmp7LIvOA"
   }
 }
