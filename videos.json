@@ -593,15 +593,6 @@
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1_4k3EEn_Nff2MXlM3w1_8A"
   },
-  "1hizHMnCtyYjdRYDJdtAfwA": {
-    "stream_url": "https://empty-flower-742a.fepivo.workers.dev/fast_stream?token=Ya0F20M3WjBXr8pcFZfhEFsSbrEWYbD-GSDotc91E3dCpLy7cnoy7FDxIoL8cBqq9toLe-D5CE0Q_sbr_7q-0O0qBerQHLaqePiz9OecxbsXC8qsFspF81H-OClc_LieWjYEPcSo7gIoIgvwn5KrZhIfWlZppCQE99yiVgB8NK5XIo8B7ziivmmz-3v3OXiQwQ07CxcsoiFfWf0SYJ1GZerlpInMEqki9_M5hJIBb8X-4fDl4vd3naXizzX3-5mreCAZEre1wBds7xFRoDHoK02FOaiuxSYLlPEqiccpLFxTT-A5eWYdv8-ADtUyUgwwRC5sCBKza_2Z9zSp7ZYjMyH1UfEjRObnM15CvYwoQbI.m3u8",
-    "title": "578997.mp4",
-    "size": "25.9 MB",
-    "res": "360p",
-    "dur": "15:52",
-    "type": "Video",
-    "terabox_url": "https://1024terabox.com/s/1hizHMnCtyYjdRYDJdtAfwA"
-  },
   "1l3GiR9K4OLYUJx4n0CKzNg": {
     "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=484282278479&type=M3U8_AUTO_480&fid=741900659489550&sign=5c4c89f7ec93a7dcfa8fafce40440c311f2e82f0&timestamp=1796096980&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=955757628565169244",
     "title": "Village_Mal.mp4_at_Streamtape.com(1).mp4",
@@ -907,5 +898,14 @@
     "dur": "03:01",
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1C9MEZUh_7m29JaiTojCOSg"
+  },
+  "1hizHMnCtyYjdRYDJdtAfwA": {
+    "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=541031021899&type=M3U8_AUTO_480&fid=1006107372419432&sign=1e393d4486e3df101de97fe25e152f6ee223a1f6&timestamp=1796126171&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=550079821178771770",
+    "title": "578997.mp4",
+    "size": "25.9 MB",
+    "res": "480p",
+    "dur": "--",
+    "type": "Video",
+    "terabox_url": "https://1024terabox.com/s/1hizHMnCtyYjdRYDJdtAfwA"
   }
 }
