@@ -610,5 +610,14 @@
     "dur": "--",
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1Cd18RbZIloCPkoxic73BzQ"
+  },
+  "1OjZKa6tERlrA2m4IEi-PAQ": {
+    "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=494112039702&type=M3U8_AUTO_480&fid=117655627865700&sign=6d29860c9e7b436930c9155efe83711d164ad87f&timestamp=1796096821&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=548368931872364881",
+    "title": "StreamA2zwrd.mp4",
+    "size": "2.5 MB",
+    "res": "480p",
+    "dur": "--",
+    "type": "Video",
+    "terabox_url": "https://1024terabox.com/s/1OjZKa6tERlrA2m4IEi-PAQ"
   }
 }
