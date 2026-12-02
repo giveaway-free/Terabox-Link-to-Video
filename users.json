@@ -2587,12 +2587,14 @@
   },
   "8925465729": {
     "username": "User_8925465729",
-    "credits": 5,
+    "credits": 4,
     "is_paid": 0,
     "paid_expiry": null,
     "lang": "bn",
     "is_blocked": false,
-    "watched": []
+    "watched": [
+      "1vOHRCzVlh-weQdGpHp_WLg"
+    ]
   },
   "8926479969": {
     "username": "User_8926479969",
