@@ -800,15 +800,6 @@
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1o-jqVsSIWsQaKR8Mm-e2-A"
   },
-  "15leKWvq7VV-aXBrbA0lYjQ": {
-    "stream_url": "https://iteraplay.tera-api37.workers.dev/fast_stream?token=kAy_mDeV_EpVFG7YamSlEbIiPWw4ZR3E9hchkYgUdeLQsoEaTa2Zjw1r9RI6WoAVxb-NcMU8qi0Q9vbm0spfTGmfoOlERg3BQosTGZqBBCPBWt_s0fISuXuabZF4p3uybsOac39Lxf6Jho1G25iCoU0ItErvpG_oheIOsiV8G38u9W6pladw_pP95TNWfrlq7nrMIwRmIK5DXGj_4d_vvm919L7pDgH0XifNdunryqrXgUP_oOwStgKmYFYwpawWIiRYcGuit8oouurhuRLRrmj2pednxQH7PLwFbW-4bL_iS1muxNuJxnm9SzLgCmVJhX-V0ezrf2voDg0hOf-xPpshWgaA1UhPyuU-6ZR4ov2_l03OQ8MCsYWB.m3u8",
-    "title": "VID_20240119_WA0100.mp4",
-    "size": "26.6 MB",
-    "res": "Auto (Adaptive)",
-    "dur": "02:31",
-    "type": "Video",
-    "terabox_url": "https://1024terabox.com/s/15leKWvq7VV-aXBrbA0lYjQ"
-  },
   "1XUqeJ2E67GjMUXQbXf9M0A": {
     "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=869372326889&type=M3U8_AUTO_480&fid=131396942409938&sign=43a1ae9d87eae88060ef21ee97aa0ba5da272fca&timestamp=1796142925&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=572403961094007001",
     "title": "2024-02-16-17-11-28.mp4",
@@ -1087,5 +1078,14 @@
     "dur": "--",
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1TySCWbwgeSnMxHDFpGlfSw"
+  },
+  "15leKWvq7VV-aXBrbA0lYjQ": {
+    "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=280035144242&type=M3U8_AUTO_480&fid=358766787809815&sign=f7817e7815b51b77c4009058fa2d177239245f54&timestamp=1796171746&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=997676739979755650",
+    "title": "VID_20240119_WA0100.mp4",
+    "size": "26.6 MB",
+    "res": "480p",
+    "dur": "--",
+    "type": "Video",
+    "terabox_url": "https://1024terabox.com/s/15leKWvq7VV-aXBrbA0lYjQ"
   }
 }
