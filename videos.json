@@ -1474,5 +1474,14 @@
     "dur": "--",
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1VCaCHUHd_fQxIrt8K8DjlQ"
+  },
+  "1xNbwXbGc9KshosqHACEv4A": {
+    "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=820933582730&type=M3U8_AUTO_480&fid=815342396945964&sign=1e32a04a097f470001a7210d187efb8a7e467e3f&timestamp=1796268237&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=669820503157623568",
+    "title": "2026-11-29-21-06-55.mp4",
+    "size": "2.2 MB",
+    "res": "480p",
+    "dur": "--",
+    "type": "Video",
+    "terabox_url": "https://1024terabox.com/s/1xNbwXbGc9KshosqHACEv4A"
   }
 }
