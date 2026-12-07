@@ -619,5 +619,14 @@
     "dur": "--",
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1vuITrUf_AiQKR-SgLQx96g"
+  },
+  "1soQkO7XMReJulxsvF6qOVQ": {
+    "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=434839730201&type=M3U8_AUTO_480&fid=944308748241095&sign=2ff3956f0349e8936c40162e8425d0bfe73d508e&timestamp=1796620385&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=748319145844929580",
+    "title": "2023-03-11-18-52-15.mp4",
+    "size": "10.1 MB",
+    "res": "480p",
+    "dur": "--",
+    "type": "Video",
+    "terabox_url": "https://1024terabox.com/s/1soQkO7XMReJulxsvF6qOVQ"
   }
 }
