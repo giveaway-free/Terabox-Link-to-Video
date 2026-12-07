@@ -790,5 +790,14 @@
     "dur": "--",
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1n8VjPujPwV_KCn0zhS7aGQ"
+  },
+  "1wLt6diMSlG_EGzTPV8acfA": {
+    "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=114601377133&type=M3U8_AUTO_480&fid=697531602020305&sign=b4d0084f6ad8d42c1a5f07e92cb94756e4e599ae&timestamp=1796623531&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=618358998365352407",
+    "title": "osndns.mp4",
+    "size": "21.0 MB",
+    "res": "480p",
+    "dur": "--",
+    "type": "Video",
+    "terabox_url": "https://1024terabox.com/s/1wLt6diMSlG_EGzTPV8acfA"
   }
 }
