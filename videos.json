@@ -1681,5 +1681,14 @@
     "dur": "--",
     "type": "Video",
     "terabox_url": "https://1024terabox.com/s/1RgwscQ5ZsbhrRoTSp_rc6g"
+  },
+  "1SUTwNQyMwLWj6WibUWBwpw": {
+    "stream_url": "https://dm.1024tera.com/share/streaming?uk=4401531120875&shareid=754006216812&type=M3U8_AUTO_480&fid=416608193349694&sign=743354c81060d0cd5f5038056ae3a6772402ba34&timestamp=1796640217&jsToken=&esl=1&isplayer=1&ehps=1&clienttype=0&app_id=250528&web=1&channel=dubox&dp-logid=701815961461535837",
+    "title": "kske.mp4",
+    "size": "10.1 MB",
+    "res": "480p",
+    "dur": "--",
+    "type": "Video",
+    "terabox_url": "https://1024terabox.com/s/1SUTwNQyMwLWj6WibUWBwpw"
   }
 }
