@@ -26,10 +26,10 @@
     "RENDER_WEB_CONCURRENCY": "1",
     "RENDER_NATIVE_ENV_PATH": "https://s3.ap-southeast-1.amazonaws.com/singapore-prod-env-artifacts.render.com",
     "RENDER_REPO_ROOT": "/opt/render/project/src",
-    "RENDER_INTERNAL_IP": "10.25.168.124",
+    "RENDER_INTERNAL_IP": "10.28.185.247",
     "RENDER_GIT_BRANCH": "main",
-    "RENDER_INSTANCE_ID": "srv-dc65m6ec6qcc73b66pg0-hibernate-86bf65b9c-fbgw9",
-    "RENDER_GIT_COMMIT": "47d9a9fb6d11bde8f5476fa65795cb9ea3bee120",
+    "RENDER_INSTANCE_ID": "srv-dc65m6ec6qcc73b66pg0-hibernate-644f8f89f9-nrpmv",
+    "RENDER_GIT_COMMIT": "eb03e0b4044fa6517e5d12e85b2244de18a88058",
     "RENDER_SERVICE_NAME": "terabox-channel-controller-telegram-bot-1",
     "RENDER_NODE_VERSION": "24.22.1",
     "RENDER_DOCKER_LOCAL_CACHE": "/opt/render/docker-cache",
@@ -49,5 +49,5 @@
     "RENDER_PROJECT_ROOT": "/opt/render/project",
     "RENDER_SRC_ROOT": "/opt/render/project/src"
   },
-  "time": "2026-12-07 21:32:17.882084"
+  "time": "2026-12-07 21:35:18.137170"
 }
