@@ -10,8 +10,8 @@
     "RENDER_NODE_INSTALLED": "true",
     "RENDER_USE_SLIM_PYTHON_ARTIFACT": "true",
     "RENDER_EXTERNAL_HOSTNAME": "terabox-channel-controller-telegram-bot-1.onrender.com",
-    "RENDER_PRE_RUN_COMMAND": "source \"${VENV_ROOT:-/opt/render/project/src/.venv}/bin/activate\"",
     "RENDER_ENV_IS_DOCKER": "false",
+    "RENDER_PRE_RUN_COMMAND": "source \"${VENV_ROOT:-/opt/render/project/src/.venv}/bin/activate\"",
     "RENDER_GIT_REPO_SLUG": "giveaway-free/Terabox-Channel-Controller-Telegram-Bot",
     "RENDER_ROOT": "/opt/render",
     "RENDER": "true",
@@ -26,17 +26,17 @@
     "RENDER_WEB_CONCURRENCY": "1",
     "RENDER_NATIVE_ENV_PATH": "https://s3.ap-southeast-1.amazonaws.com/singapore-prod-env-artifacts.render.com",
     "RENDER_REPO_ROOT": "/opt/render/project/src",
-    "RENDER_INTERNAL_IP": "10.26.57.39",
+    "RENDER_INTERNAL_IP": "10.29.68.254",
     "RENDER_GIT_BRANCH": "main",
-    "RENDER_INSTANCE_ID": "srv-dc65m6ec6qcc73b66pg0-hibernate-697795fdd4-rgd2m",
-    "RENDER_GIT_COMMIT": "03e2a1ac5180dfe30073271b28fba98359b55b62",
+    "RENDER_INSTANCE_ID": "srv-dc65m6ec6qcc73b66pg0-hibernate-d8cbdd97c-7vz6z",
+    "RENDER_GIT_COMMIT": "ba8a76ec72e7208fb270cb469cd7ab30097fe6e1",
     "RENDER_SERVICE_NAME": "terabox-channel-controller-telegram-bot-1",
     "RENDER_NODE_VERSION": "24.22.1",
     "RENDER_DOCKER_LOCAL_CACHE": "/opt/render/docker-cache",
     "KUBERNETES_PORT_443_TCP_PROTO": "tcp",
     "KUBERNETES_PORT_443_TCP_ADDR": "10.12.0.1",
-    "RENDER_ENV": "python-3",
     "RENDER_INTERNAL_HOSTNAME": "srv-dc65m6ec6qcc73b66pg0.own-d20dh1fdiees739df6l0.svc.cluster.local",
+    "RENDER_ENV": "python-3",
     "RENDER_DISCOVERY_SERVICE": "terabox-channel-controller-telegram-bot-1-discovery",
     "RENDER_DIR": "render",
     "RENDER_SERVICE_SLUG": "terabox-channel-controller-telegram-bot-1",
@@ -49,5 +49,5 @@
     "RENDER_PROJECT_ROOT": "/opt/render/project",
     "RENDER_SRC_ROOT": "/opt/render/project/src"
   },
-  "time": "2026-12-07 22:32:49.611108"
+  "time": "2026-12-07 22:35:38.571522"
 }
