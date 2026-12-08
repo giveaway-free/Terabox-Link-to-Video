@@ -10,8 +10,8 @@
     "RENDER_NODE_INSTALLED": "true",
     "RENDER_USE_SLIM_PYTHON_ARTIFACT": "true",
     "RENDER_EXTERNAL_HOSTNAME": "terabox-channel-controller-telegram-bot-1.onrender.com",
-    "RENDER_ENV_IS_DOCKER": "false",
     "RENDER_PRE_RUN_COMMAND": "source \"${VENV_ROOT:-/opt/render/project/src/.venv}/bin/activate\"",
+    "RENDER_ENV_IS_DOCKER": "false",
     "RENDER_GIT_REPO_SLUG": "giveaway-free/Terabox-Channel-Controller-Telegram-Bot",
     "RENDER_ROOT": "/opt/render",
     "RENDER": "true",
@@ -26,10 +26,10 @@
     "RENDER_WEB_CONCURRENCY": "1",
     "RENDER_NATIVE_ENV_PATH": "https://s3.ap-southeast-1.amazonaws.com/singapore-prod-env-artifacts.render.com",
     "RENDER_REPO_ROOT": "/opt/render/project/src",
-    "RENDER_INTERNAL_IP": "10.25.67.221",
+    "RENDER_INTERNAL_IP": "10.27.210.45",
     "RENDER_GIT_BRANCH": "main",
-    "RENDER_INSTANCE_ID": "srv-dc65m6ec6qcc73b66pg0-hibernate-849c9cbbb5-g52cs",
-    "RENDER_GIT_COMMIT": "2018bb611f92e5133c04a991036a5425a81f0d15",
+    "RENDER_INSTANCE_ID": "srv-dc65m6ec6qcc73b66pg0-hibernate-8fbb8c79-hgsmr",
+    "RENDER_GIT_COMMIT": "41655a52ee00eb0eafa5c12d090eaa673cd07b54",
     "RENDER_SERVICE_NAME": "terabox-channel-controller-telegram-bot-1",
     "RENDER_NODE_VERSION": "24.22.1",
     "RENDER_DOCKER_LOCAL_CACHE": "/opt/render/docker-cache",
@@ -49,5 +49,5 @@
     "RENDER_PROJECT_ROOT": "/opt/render/project",
     "RENDER_SRC_ROOT": "/opt/render/project/src"
   },
-  "time": "2026-12-08 07:47:34.884606"
+  "time": "2026-12-08 07:50:43.324813"
 }
