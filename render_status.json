@@ -26,17 +26,17 @@
     "RENDER_WEB_CONCURRENCY": "1",
     "RENDER_NATIVE_ENV_PATH": "https://s3.ap-southeast-1.amazonaws.com/singapore-prod-env-artifacts.render.com",
     "RENDER_REPO_ROOT": "/opt/render/project/src",
-    "RENDER_INTERNAL_IP": "10.28.92.170",
+    "RENDER_INTERNAL_IP": "10.25.136.204",
     "RENDER_GIT_BRANCH": "main",
-    "RENDER_INSTANCE_ID": "srv-dc65m6ec6qcc73b66pg0-hibernate-6578cc74bf-csprd",
-    "RENDER_GIT_COMMIT": "244dd1fc9829c1bbd426a695c88c2f745189cf42",
+    "RENDER_INSTANCE_ID": "srv-dc65m6ec6qcc73b66pg0-hibernate-dd4946d8d-frbg8",
+    "RENDER_GIT_COMMIT": "29e5a20d1ffc8e4e37811ea8d9695b0d3e418ae9",
     "RENDER_SERVICE_NAME": "terabox-channel-controller-telegram-bot-1",
     "RENDER_NODE_VERSION": "24.22.1",
     "RENDER_DOCKER_LOCAL_CACHE": "/opt/render/docker-cache",
     "KUBERNETES_PORT_443_TCP_PROTO": "tcp",
     "KUBERNETES_PORT_443_TCP_ADDR": "10.12.0.1",
-    "RENDER_INTERNAL_HOSTNAME": "srv-dc65m6ec6qcc73b66pg0.own-d20dh1fdiees739df6l0.svc.cluster.local",
     "RENDER_ENV": "python-3",
+    "RENDER_INTERNAL_HOSTNAME": "srv-dc65m6ec6qcc73b66pg0.own-d20dh1fdiees739df6l0.svc.cluster.local",
     "RENDER_DISCOVERY_SERVICE": "terabox-channel-controller-telegram-bot-1-discovery",
     "RENDER_DIR": "render",
     "RENDER_SERVICE_SLUG": "terabox-channel-controller-telegram-bot-1",
@@ -49,5 +49,5 @@
     "RENDER_PROJECT_ROOT": "/opt/render/project",
     "RENDER_SRC_ROOT": "/opt/render/project/src"
   },
-  "time": "2026-12-08 01:40:58.403209"
+  "time": "2026-12-08 01:43:48.404342"
 }
